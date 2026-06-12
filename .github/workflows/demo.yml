@@ -1,0 +1,20 @@
+name: Demo CI Pipeline
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Source
+        uses: actions/checkout@v4
+
+      - name: Display File Content
+        run: cat index.html
+
+      - name: Print Success Message
+        run: echo "CI/CD Pipeline Executed Successfully"
